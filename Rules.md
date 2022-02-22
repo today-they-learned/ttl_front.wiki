@@ -8,7 +8,7 @@
 
 
 ## Issue
-- 이슈 생성시 github project에 연결하고 상태를 추가합니다. (중요 ❗ )
+- 이슈 생성시 github project에 연결하고 상태를 추가합니다. (중요 ❗ ) 기능개발의 경우 Feature Todo, 버그는 BugFix Todo로..
 - 이슈는 최소의 단위로 나눠서 추가합니다. (같은 큰 맥락의 기능일경우 `{main-issue}-{sub-issue1}, {main-issue}-{sub-issue2}` 식으로 명명하는 것도 좋습니다.)
 - 라벨을 활용합니다.
 
@@ -34,7 +34,8 @@
   이때, 해당 pr이 머지되고 난 후 base 브랜치(`feature/{main-issue}`의 기능 개발이 완료되는 상황이라면, 이후 해당 브랜치를 develop에 머지해야 함을 명시합니다. (라벨로 표현해도 좋습니다.) 📌 
 - pr을 올린 브랜치를 수정중이라면 상태를 명시하도록 합니다. (developing 라벨)
 - 코드리뷰시 netlify preview를 활용합니다. 변경사항을 직접 눈으로 확인 해 볼 수 있습니다.
-- 두명의 approve를 받고 netlify build를 통과할 시에 해당 base branch에 Merge 할 수 있습니다. (본인이 리뷰어일때, 내 리뷰로 인해 기준이 통과되는 경우, merge needed 라벨을 달아서 표현해주도록 합시다.)
+- 2명의 approve를 받고 netlify build를 통과할 시에 해당 base branch에 Merge 할 수 있습니다. (본인이 리뷰어일때, 내 리뷰로 인해 기준이 통과되는 경우, merge needed 라벨을 달아서 표현해주도록 합시다.)
+- 단, 급한 버그 수정의 경우(버그label plz) 1명의 approve로도 merge 하도록 합니다.
 - Merge는 해당 pr의 assignee가 하도록 합니다. 만약 📌 항목에 해당하는 경우라면 base 브랜치를 develop에 머지하는 작업도 같이 수행합니다.
 - 리뷰가 달린 후 리뷰내용을 반영하여 수정했다면, 해당 comment에 수정사항이 반영된 커밋 id를 남겨줍니다. (그냥 해당 커밋 id만 댓글로 치면 알아서 링크로 달립니다.)
 
