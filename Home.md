@@ -22,7 +22,7 @@
 - 의미없는 커밋 혹은 다른 개발자가 알아들을 수 없는 커밋은 적지 않습니다.
 
 ## Branch
-- master : 실제 배포중인 브랜치입니다. develop 브랜치가 서비스 가능한 레벨에 도달했을때 master에 머지합니다.
+- main : 실제 배포중인 브랜치입니다. develop 브랜치가 서비스 가능한 레벨에 도달했을때 main에 머지합니다.
 - develop : 개발 브랜치입니다. 개발 중 병합을 위해 사용합니다.
 - feature : 기능 개발시 사용합니다. 이슈 넘버를 트래킹하여 번호를 붙이기도 합니다. `ex) feature/{issue-number}_{feature-name}`
   만약 한 기능에 대해 여러개의 작은 이슈가 포함되는 경우라면 `feature/{main-issue}` 브랜치를 생성 후, `feature/{main-issue}/{issue-number}_{sub-issue}` 브랜치에서 개발 한 후 `feature/{main-issue}` 에 Pr을 올려 병합하며, 이후 main issue가 완료되었을 때 develop 브랜치에 병합하는 방식으로 활용할 수 있습니다.
@@ -49,6 +49,21 @@
 #### 내가 리뷰어라면
 - 리뷰를 달 line을 잘 선택하여 달아줍니다. 해당 코드가 수정되었을 때 자연스럽게 삭제될 부분에 리뷰를 달게되면, outdate 라는 라벨이 comment에 붙게 된답니다
 
+### ❗ 머지할 때
+![image](https://user-images.githubusercontent.com/55120738/155202202-675119e1-711a-46a4-a159-1dbe99023e8d.png)
+
+**그냥 머지 버튼 누르지 말고 옵션을 선택합시다.**
+
+1. develop(or stage) → main : create a merge commit 옵션 사용
+: merge commit이 남는다. main 브랜치에는 merge 시점이 필요하니 해당 전략을 사용한다. 기존에는 이 전략을 모든 브랜치에 사용해서 커밋 히스토리 곳곳에 머지 커밋이 자주 나타났다.
+
+2. feat or fix → develop: squash and merge 옵션 사용
+: PR의 커밋 로그를 하나로 묶을 수 있다. 원자적인 커밋 또는 PR 기능과 전혀 상관 없는 커밋 로그(ex. 콘솔 로그 제거)를 하나로 합쳐서 의미 있는 커밋 로그만 남긴다. PR 제목이 커밋 로그가 된다.
+
+3. develop → feat or fix: rebase and merge 옵션 사용
+: merge commit이 남지 않는다. develop 브랜치를 내 브랜치로 pull할 때 사용해 쓸데 없는 merge commit을 남기지 않는다.
+
+[출처](https://another-light.tistory.com/71) 
 
 <br />
 
