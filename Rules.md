@@ -21,10 +21,10 @@
 
 ## Branch
 - develop : 개발 브랜치입니다. 따로 master는 두지 않았기 때문에 본 브랜치가 master입니다.
-- feature : 기능 개발시 사용합니다. 이슈 넘버를 트래킹하여 번호를 붙이기도 합니다. `ex) feature/{issue-number}-{feature-name}`
-  만약 한 기능에 대해 여러개의 작은 이슈가 포함되는 경우라면 `feature/{main-issue}` 브랜치를 생성 후, `feature/{main-issue}/{issue-number}-{sub-issue}` 브랜치에서 개발 한 후 `feature/{main-issue}` 에 Pr을 올려 병합하며, 이후 main issue가 완료되었을 때 develop 브랜치에 병합하는 방식으로 활용할 수 있습니다.
+- feature : 기능 개발시 사용합니다. 이슈 넘버를 트래킹하여 번호를 붙이기도 합니다. `ex) feature/{issue-number}_{feature-name}`
+  만약 한 기능에 대해 여러개의 작은 이슈가 포함되는 경우라면 `feature/{main-issue}` 브랜치를 생성 후, `feature/{main-issue}/{issue-number}_{sub-issue}` 브랜치에서 개발 한 후 `feature/{main-issue}` 에 Pr을 올려 병합하며, 이후 main issue가 완료되었을 때 develop 브랜치에 병합하는 방식으로 활용할 수 있습니다.
   이 경우 한 sub issue에 대해 여러명이 작업을 동시에 진행할 수 있다는 장점이 있습니다.
-- bug : 버그 수정시 사용합니다. 이슈 넘버를 트래킹하여 번호를 붙이기도 합니다. `ex) bug/{issue-number}-{name}`
+- bug : 버그 수정시 사용합니다. 이슈 넘버를 트래킹하여 번호를 붙이기도 합니다. `ex) bug/{issue-number}_{name}`
 - 브랜치 생성 시 중복되는 커밋이 발생하지 않도록 현재 브랜치를 확인합니다.
 - 한 브랜치에서는 한 기능만 개발하도록 합니다. 여러가지 기능이 중복 될 경우 해당 브랜치의 목적성이 흐려집니다.
 
