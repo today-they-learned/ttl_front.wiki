@@ -22,7 +22,8 @@
 - 의미없는 커밋 혹은 다른 개발자가 알아들을 수 없는 커밋은 적지 않습니다.
 
 ## Branch
-- develop : 개발 브랜치입니다. 따로 master는 두지 않았기 때문에 본 브랜치가 master입니다.
+- master : 실제 배포중인 브랜치입니다. develop 브랜치가 서비스 가능한 레벨에 도달했을때 master에 머지합니다.
+- develop : 개발 브랜치입니다. 개발 중 병합을 위해 사용합니다.
 - feature : 기능 개발시 사용합니다. 이슈 넘버를 트래킹하여 번호를 붙이기도 합니다. `ex) feature/{issue-number}_{feature-name}`
   만약 한 기능에 대해 여러개의 작은 이슈가 포함되는 경우라면 `feature/{main-issue}` 브랜치를 생성 후, `feature/{main-issue}/{issue-number}_{sub-issue}` 브랜치에서 개발 한 후 `feature/{main-issue}` 에 Pr을 올려 병합하며, 이후 main issue가 완료되었을 때 develop 브랜치에 병합하는 방식으로 활용할 수 있습니다.
   이 경우 한 sub issue에 대해 여러명이 작업을 동시에 진행할 수 있다는 장점이 있습니다.
