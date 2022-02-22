@@ -8,7 +8,7 @@
 
 
 ## Issue
-- 이슈 생성시 github project에 연결하고 상태를 추가합니다.
+- 이슈 생성시 github project에 연결하고 상태를 추가합니다. (중요 ❗ )
 - 이슈는 최소의 단위로 나눠서 추가합니다. (같은 큰 맥락의 기능일경우 `{main-issue}-{sub-issue1}, {main-issue}-{sub-issue2}` 식으로 명명하는 것도 좋습니다.)
 - 라벨을 활용합니다.
 
