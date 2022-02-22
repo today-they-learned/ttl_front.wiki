@@ -41,7 +41,7 @@
 - pr을 올린 브랜치를 수정중이라면 상태를 명시하도록 합니다. (developing 라벨)
 - 코드리뷰시 netlify preview를 활용합니다. 변경사항을 직접 눈으로 확인 해 볼 수 있습니다.
 - 2명의 approve를 받고 netlify build를 통과할 시에 해당 base branch에 Merge 할 수 있습니다. (본인이 리뷰어일때, 내 리뷰로 인해 기준이 통과되는 경우, merge needed 라벨을 달아서 표현해주도록 합시다.)
-- 단, 급한 버그 수정(hotfix) 혹은 간단한 수정(simple)의 경우 1명의 approve로도 merge 하도록 합니다.
+- 단 hotfix 브랜치는 1명으로도 merge 가능하도록 합니다.
 - Merge는 해당 pr의 assignee가 하도록 합니다. 만약 📌 항목에 해당하는 경우라면 base 브랜치를 develop에 머지하는 작업도 같이 수행합니다.
 - 리뷰가 달린 후 리뷰내용을 반영하여 수정했다면, 해당 comment에 수정사항이 반영된 커밋 id를 남겨줍니다. (그냥 해당 커밋 id만 댓글로 치면 알아서 링크로 달립니다.)
 - 리뷰 내용을 반영하여 수정하였다면, 다시 리뷰를 요청합니다. 라벨은 Inreivew로 변경.
